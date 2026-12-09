@@ -17,7 +17,7 @@ the COSMAC VIP to the original Xbox. It runs on macOS (Apple Silicon), Windows a
   [Windows](Building-on-Windows) and [Linux](Building-on-Linux).
 - **Xbox setup:** see [README-XBOX.txt](https://github.com/raddad772/emusyne/blob/main/docs/README-XBOX.txt).
   You mostly need the BIOS; you can convert a xemu hard disk or let Emusyne create a fresh one.
-- **Xbox peripherals:** [Microphone](Microphone) (karaoke games and the Communicator),
+- **Xbox peripherals:** [Light Gun](Light-Gun) (also Dreamcast), [Microphone](Microphone) (karaoke games and the Communicator),
   [Real Steel Battalion Controller](Real-Steel-Battalion-Controller).
 - **Found a problem?** [Open an issue](https://github.com/raddad772/emusyne/issues).
 
