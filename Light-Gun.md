@@ -1,7 +1,13 @@
 # Light Gun
 
-Emusyne emulates the light guns of the **Xbox** (a Mad Catz-style gun, for games such as House of the Dead III) and
-the **Dreamcast**. You aim with your mouse, a finger on a touch screen, or a PC light gun that works as a mouse.
+Emusyne emulates the light guns of two consoles:
+
+- **Dreamcast:** the Dreamcast gun, for games such as The House of the Dead 2 and Confidential Mission.
+- **Xbox:** a Mad Catz-style gun, for games such as The House of the Dead III.
+
+Guns for other consoles (the NES Zapper, Super Scope, Menacer, Light Phaser, GunCon) aren't emulated yet.
+
+You aim with your mouse, a finger on a touch screen, or a PC light gun that works as a mouse.
 
 These features are in development builds from December 9, 2026, and will be in the next release.
 
@@ -14,8 +20,11 @@ The easiest way is to give the **mouse** a port (step 2): choosing a port for th
 
 Or plug one in directly:
 
-- **Full GUI, Xbox:** menu **Xbox > Controllers and Peripherals**, set **Controller port 1** to **Xbox Light Gun**.
-- **Console mode:** the **Controllers** page, **What is plugged in** section, set **Controller port 1** to the light gun.
+- **Full GUI, Dreamcast:** the **Dreamcast** menu, **Configuration**, **Peripherals**: set **Maple port A** to
+  **Dreamcast Light Gun**.
+- **Full GUI, Xbox:** the **Xbox** menu, **Controllers and Peripherals**: set **Controller port 1** to **Xbox Light Gun**.
+- **Console mode (both):** the **Controllers** page, **What is plugged in** section: set port 1 (Maple port A on the
+  Dreamcast) to the light gun.
 
 To go back, set the port to the controller again, or use **Reset to the default layout** there.
 
@@ -24,7 +33,7 @@ To go back, set the port to the controller again, or use **Reset to the default 
 **Full GUI:** Settings > Input, **Ports** section, **Mouse (light gun)**. **Console mode:** the **Controllers** page,
 **Mouse (light gun)** row.
 
-Pick the port the gun is on (for one player, port 1):
+Pick the port the gun is on (for one player, port 1, or Maple port A on the Dreamcast):
 
 - An empty port: the choice reads "(plugs in a light gun)" and does so.
 - A port with a controller: the full GUI offers "(replaces the controller with a light gun)"; in console mode a
